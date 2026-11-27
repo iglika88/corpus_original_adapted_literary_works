@@ -1,4 +1,4 @@
-# A Multilingual Corpus of Mapped Original and Adapted Literary Texts
+# LMAO (Literary Multilingual Adaptations and Originals)
 
 This repository pertains to an assembled multilingual corpus of mapped original and adapted literary texts.
 
